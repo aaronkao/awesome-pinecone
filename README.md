@@ -32,6 +32,9 @@ Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 - [Pinecone Nexus Offers a Knowledge Engine for Agents](https://www.computerweekly.com/blog/CW-Developer-Network/Pinecone-Nexus-offers-a-knowledge-engine-for-agents) - Computer Weekly's Developer Network on Nexus
 - [Pinecone Providing Compiled Vector Artifacts to Accelerate AI Agents](https://www.blocksandfiles.com/ai-ml/2026/05/05/pinecone-providing-compiled-vector-artifacts-to-accelerate-ai-agents/5219380) - Blocks & Files on the Nexus launch
 - [Pinecone Tutorial: Getting Started with Vector Search in Python (2026)](https://dev.to/kalyna_pro/pinecone-tutorial-getting-started-with-vector-search-in-python-2026-1fpi) - Hands-on walkthrough from index creation to a Claude-powered RAG pipeline
+- [Pinecone Introduces Open Source Vector Search Extension for PostgreSQL](https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/) - InfoQ news report on the open source pg_pinecone Postgres extension.
+- [Build a Q&A Bot over Your Company Docs with Pinecone and Claude](https://dev.to/_579356bdff348c05e9ae17/build-a-qa-bot-over-your-company-docs-with-pinecone-claude-python-sdk-v10-4ane) - Tutorial for a cited Q&A bot using Pinecone integrated embedding, reranking, and Claude.
+- [From Source Records to a Cited Account Brief with Pinecone Nexus](https://www.linkedin.com/pulse/from-source-records-cited-account-brief-pinecone-nexus-y4mef) - Walkthrough and demo of Pinecone Nexus building a cited sales account brief.
 
 ### Videos
 - [Getting Started with Pinecone](https://www.youtube.com/watch?v=H6kCi7esgw0) - Walkthrough of Quickstart notebook
@@ -97,6 +100,7 @@ Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 - [Pulumi](https://docs.pinecone.io/integrations/pulumi)
 - [Pinecone BYOC](https://github.com/pinecone-io/pulumi-pinecone-byoc) - Deploy Pinecone in your own AWS, GCP, or Azure account
 - [Nexus Installer](https://github.com/pinecone-io/nexus-installer) - Self-hosted installer for deploying Pinecone Nexus into your own Kubernetes cluster
+- [pg_pinecone Now Deploys on Railway in One Click](https://www.pinecone.io/blog/pg-pinecone-railway/) - One-click Railway template running Postgres 18 with pg_pinecone preinstalled.
 
 ### Development
 - [Pinecone Assistant MCP](https://github.com/pinecone-io/assistant-mcp)
