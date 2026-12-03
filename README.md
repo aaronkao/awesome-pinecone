@@ -81,6 +81,7 @@ Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 
 ## Tools
 ### Administration
+- [DBine](https://github.com/addlayer-io/dbine) - Open-source desktop app for Windows, macOS and Linux to browse, query and manage Pinecone indexes and namespaces, with metadata filters and vector search
 - [Pinecone Embedding Atlas: Interactive Vector Visualization](https://github.com/martingaida/embedding_atlas) - Explore embeddings directly from a Jupyter notebook
 - [Pinecone Explorer](https://github.com/stepandel/pinecone-explorer) - MacOS desktop app for exploring and managing Pinecone vector databases, with semantic search across 13+ embedding providers, metadata filtering, and batch operations
 - [Pinecone for VS Code](https://github.com/pinecone-io/pinecone-vscode) - Build, test, and operate Pinecone indexes and assistants from inside VS Code
