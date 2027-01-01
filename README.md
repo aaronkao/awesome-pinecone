@@ -32,6 +32,11 @@ Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 - [Pinecone Nexus Offers a Knowledge Engine for Agents](https://www.computerweekly.com/blog/CW-Developer-Network/Pinecone-Nexus-offers-a-knowledge-engine-for-agents) - Computer Weekly's Developer Network on Nexus
 - [Pinecone Providing Compiled Vector Artifacts to Accelerate AI Agents](https://www.blocksandfiles.com/ai-ml/2026/05/05/pinecone-providing-compiled-vector-artifacts-to-accelerate-ai-agents/5219380) - Blocks & Files on the Nexus launch
 - [Pinecone Tutorial: Getting Started with Vector Search in Python (2026)](https://dev.to/kalyna_pro/pinecone-tutorial-getting-started-with-vector-search-in-python-2026-1fpi) - Hands-on walkthrough from index creation to a Claude-powered RAG pipeline
+- [Compile knowledge, don't just retrieve it: Jeffrey Zhu on knowledge infrastructure](https://techintelpro.com/interviews/compile-knowledge-dont-just-retrieve-it-pinecones-jeffrey-zhu-on-the-shift-from-vector-database-to-knowledge-infrastructure) - An interview with Pinecone's VP of Product on Nexus, KnowQL and the move beyond basic RAG.
+- [Pinecone brings one-click pg_pinecone deployment to Render](https://www.unite.ai/pinecone-brings-one-click-pg-pinecone-deployment-to-render/) - A news article on the one-click Render template for running pg_pinecone.
+- [Pinecone adds early-access Open Knowledge Format support to Nexus](https://www.unite.ai/pinecone-adds-early-access-open-knowledge-format-support-to-nexus/) - A news article on Open Knowledge Format import and export in Pinecone Nexus.
+- [Your vectors are portable. Are your search results?](https://www.infoworld.com/article/4260011/your-vectors-are-portable-are-your-search-results.html) - An InfoWorld opinion piece on vector database migration that discusses Pinecone's Chroma Cloud migration guide.
+- [pg_pinecone runs vector search inside the Postgres database](https://dev.to/neticslabs/pgpinecone-runs-vector-search-inside-the-postgres-database-2jag) - A third-party explainer of the native, pgvector and remote engines in pg_pinecone.
 
 ### Videos
 - [Getting Started with Pinecone](https://www.youtube.com/watch?v=H6kCi7esgw0) - Walkthrough of Quickstart notebook
@@ -54,6 +59,7 @@ Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 - [From Vector Databases to Knowledge Engines: The Next Layer of AI](https://metacast.app/podcast/ai-a16z/3mdYOOG6/from-vector-databases-to-knowledge-engines-the-next-layer-of-ai/fmWbPkmp) - Pinecone CEO Ash Ashutosh with Peter Levine on AI + a16z, covering the Nexus launch
 - [The Timelessness of Vector Databases](https://open.spotify.com/episode/1pvf6WmO4wnjo15vzd9yCC) - Ram Sriharsha, CTO at Pinecone, on Dev Interrupted
 - [The Search Revolution: Dense vs. Sparse Vectors](https://whatthedev.buzzsprout.com/673192/episodes/17391556-314-the-search-revolution-dense-vs-sparse-vectors-with-jack-pertschuk-from-pinecone) - Jack Pertschuk, Principal Engineer at Pinecone, on What the Dev?
+- [Do AI agents still need vector databases? With Amir Ingber](https://podcasts.apple.com/us/podcast/do-ai-agents-still-need-vector-databases-amir-ingber/id1834616211?i=1000810249719) - A podcast episode where a Pinecone principal scientist discusses grep versus vector search for AI agents.
 
 ### Research
 - [Efficient Constant-Space Multi-Vector Retrieval](https://www.pinecone.io/research/efficient-constant-space-multi-vector-retrieval/)
@@ -124,6 +130,7 @@ Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 - [Pinecone n8n Templates](https://github.com/pinecone-io/n8n-templates) - Official ready-to-use n8n workflows for chatting with your data and processing documents
 - [Pinecone Assistant n8n Node](https://github.com/pinecone-io/n8n-nodes-pinecone-assistant) - Official n8n community node for Pinecone Assistant
 - [OmniRAG-n8n](https://github.com/ziadnasar6-lgtm/OmniRAG-n8n) - Self-hosted n8n RAG system that ingests Google Drive documents into Pinecone using Ollama
+- [Search on Postgres with pg_pinecone (Windmill script)](https://hub.windmill.dev/scripts/pg_pinecone/23702/search-on-postgres-with-pg_pinecone-pg_pinecone) - A Windmill Hub script that sets up pg_pinecone and runs a sample vector search.
 
 ### Migration
 - [Chroma Cloud to Pinecone Migration](https://github.com/pinecone-field/chromacloud-migration) - Scripts and an Agent Skill to move a Chroma Cloud collection into a Pinecone index, reusing existing embeddings and validating each step before cutover
